@@ -1,0 +1,82 @@
+url,word_count,sentence_count,flesch_reading_ease,top_keywords
+https://www.cm-alliance.com/cybersecurity-blog,326,8,-6.816181426332264,security|service|info|audience|secure
+https://www.varonis.com/blog/cybersecurity-tips,5778,316,37.36636402984814,data|security|access|information|ai
+https://www.cisecurity.org/insights/blog/11-cyber-defense-tips-to-stay-secure-at-work-and-home,2011,121,53.27439959171579,use|data|secure|security|email
+https://www.cisa.gov/topics/cybersecurity-best-practices,1502,61,7.548876537916044,secure|best|website|security|use
+https://www.qnbtrust.bank/Resources/Learning-Center/Blog/7-cyber-security-tips,0,0,0.0,
+https://nordlayer.com/learn/network-security/basics/,3814,299,22.885787708272858,network|security|access|data|tools
+https://www.fortinet.com/resources/cyberglossary/what-is-network-security,13433,627,14.731331623385927,security|network|access|data|secure
+https://www.cisco.com/site/us/en/learn/topics/security/what-is-network-security.html,949,56,29.259875526870417,security|network|access|secure|need
+https://www.trendmicro.com/en_us/what-is/network-security/network-security-basics.html,3882,216,37.415012420957595,security|network|data|access|user
+https://digitdefence.com/blog/fundamentals-of-network-security-in-computer-networks,4035,173,19.026781408205494,network|security|data|access|2025
+https://guardiandigital.com/resources/blog/guide-on-phishing,3284,242,54.47897689902763,email|security|2025|need|data
+https://cofense.com/blog,602,37,37.78257931844891,2025|ai|email|security|intelligence
+https://www.connectwise.com/blog/phishing-prevention-tips,0,0,0.0,
+https://www.phriendlyphishing.com/blog,23,2,51.1489285714286,2025
+https://inspiredelearning.com/blog/phishing-protection-checklist/,5024,248,28.383741977706507,security|information|email|business|social
+https://en.wikipedia.org/wiki/SD-WAN,6207,304,27.944216306679323,wan|sd|sd wan|network|retrieved
+https://www.cisco.com/site/us/en/learn/topics/networking/what-is-sd-wan.html,558,33,27.61985176676515,wan|sd wan|sd|network|security
+https://www.fortinet.com/resources/cyberglossary/sd-wan-explained,8628,419,6.453030942442837,wan|sd wan|sd|security|network
+https://www.hpe.com/us/en/what-is/sd-wan.html,0,0,0.0,
+https://remotedesktop.google.com/,18,1,71.06500000000001,
+https://support.microsoft.com/en-us/windows/how-to-use-remote-desktop-5fe128d5-8fb1-7a23-3b8a-41e636865e8c,0,0,0.0,
+https://support.apple.com/guide/remote-desktop/welcome/mac,75,6,61.70045045045046,search|site|create|users|2025
+https://en.wikipedia.org/wiki/Remote_desktop_software,3084,143,30.714040867389485,retrieved|security|access|network|used
+https://www.cloudflare.com/learning/access-management/what-is-ztna/,0,0,0.0,
+https://www.fortinet.com/solutions/enterprise-midsize-business/network-access/application-access,5534,221,27.952654835066596,ztna|access|security|users|user
+https://www.microsoft.com/en-us/security/business/security-101/what-is-zero-trust-network-access-ztna,5405,297,15.42380970218909,ztna|access|network|security|secure
+https://www.zscaler.com/resources/security-terms-glossary/what-is-zero-trust-network-access,2922,172,30.13157131849661,ztna|access|network|security|users
+https://www.efax.com/,10439,484,38.04686769797411,fax|online|secure|email|security
+https://sign.dropbox.com/products/dropbox-fax,1787,106,52.85433771679058,fax|online|machine|email|users
+https://www.fax.plus/,1503,88,34.04461821370015,fax|online|security|email|service
+https://comfax.com/reviews/free-fax/,13307,637,59.62053007054156,fax|free|service|10|online
+https://nytlicensing.com/latest/trends/content-marketing-best-practices-2022/,2914,157,43.54515910278786,content|marketing|content marketing|audience|brand
+https://copyblogger.com/content-marketing/,18194,878,49.538221680135564,content|content marketing|marketing|audience|social media
+https://www.twilio.com/en-us/blog/insights/content-marketing-best-practices,18255,1036,51.338338970155576,content|right|marketing|content marketing|best
+https://www.akkio.com/beginners-guide-to-machine-learning,21292,1033,44.68515742963922,data|learning|machine learning|machine|ai
+https://medium.com/@amitvsolutions/machine-learning-101-the-complete-beginners-guide-to-machine-learning-686a30cbcf6b,8141,414,39.71688148903078,learning|data|model|machine learning|machine
+https://realpython.com/tutorials/data-science/,521,17,12.230953426557278,data|2025|2024|learning|machine learning
+https://www.geeksforgeeks.org/data-science/data-science-with-python-tutorial/,1087,26,-0.12465970832138851,data|machine learning|learning|machine|using
+https://jakevdp.github.io/PythonDataScienceHandbook/,392,12,15.062500000000028,data|learning|machine learning|machine|content
+https://www.w3schools.com/datascience/,449,23,49.86135722679202,free|data|com|website|use
+https://towardsdatascience.com/machine-learning-basics-with-examples-part-1-c2d37247ec3d,0,0,0.0,
+https://www.analyticsvidhya.com/blog/2021/09/comprehensive-guide-on-machine-learning/,0,0,0.0,
+https://aws.amazon.com/what-is/deep-learning/,3812,226,36.82073358174199,learning|ai|data|machine learning|machine
+https://developers.google.com/search/docs/fundamentals/seo-starter-guide,20942,871,52.56301166723108,search|site|google|content|page
+https://digitalmarketinginstitute.com/blog/what-is-seo,474,18,20.12111596312471,marketing|digital|digital marketing|search|seo
+https://www.coursera.org/articles/content-strategy,1566,79,45.310854633496405,content|audience|strategy|create|business
+https://www.youtube.com/creators/how-things-work/content-creation-strategy/,2525,127,58.102437344437334,audience|content|make|help|new
+https://digitalmarketinginstitute.com/blog/what-are-the-most-effective-digital-marketing-strategies,236,8,12.51739864864868,digital|strategy|marketing|digital marketing|search
+https://emotive.io/blog/11-essential-digital-marketing-tips,4716,251,45.39502390438247,marketing|digital|digital marketing|customers|content
+https://www.forbes.com/advisor/business/what-is-digital-marketing/,2674,142,38.40137824690811,marketing|digital marketing|digital|email|seo
+https://blog.hubspot.com/marketing/what-is-digital-marketing,17442,894,45.404581970509525,marketing|digital marketing|digital|content|social media
+https://www.investopedia.com/terms/s/seo.asp,0,0,0.0,
+https://mailchimp.com/marketing-glossary/content-marketing/,7996,364,38.980197483801874,content|marketing|content marketing|audience|social media
+https://sproutsocial.com/insights/social-media-marketing-strategy/,31995,1322,34.84462466071486,social|social media|media|marketing|strategy
+https://www.shopify.com/blog/ecommerce-seo-beginners-guide,20052,1131,54.48875299760192,seo|google|search|content|product
+https://www.dollardays.com/?srsltid=AfmBOopXjdOu2Kwq6fwYN9FPfB19MorSOf5UyS0EisxFSAzOm8wbl8KF,0,0,0.0,
+https://www.woot.com/,254,28,54.71201923076927,shipping|amazon|com|free|details
+https://www.shopmissa.com/?srsltid=AfmBOoqr-F6zzKR-vGPqksAZp1wW4niXlINdN2eAREiMVNtHez_0-gAB,1862,109,86.27658651576888,right|new|shop|10|11
+https://martie.com/?srsltid=AfmBOoqTEC0QXQ3xYEvV1VWP6OX6EZboYFZDuiiilhyLfDJNbuXIZ97r,5214,317,100.56303139091561,add cart|cart|add|99|shop
+https://www.dealsofamerica.com/,45262,3726,76.30564415933699,99|deal|amazon com|view info|info click
+https://www.dealnews.com/,9169,438,58.33973293903034,amazon|free shipping|shop|shipping|deal
+https://viewyourdeal.com/,625,42,81.6929618473896,deal|shipping|free shipping|shop|99
+https://americasstealsanddeals.com/,1935,157,79.05916053266151,99|deal|shop|price|email
+https://www.pricegrabber.com/,81,6,51.59666666666669,save|shop|right|com|best
+https://www.wikihow.com/Make-Money-Online,287,18,55.229456099456115,online|make|business|page|website
+https://en.wikipedia.org/wiki/Search_engine_optimization,10206,615,50.238030105022546,search|google|retrieved|archived|seo
+https://simple.wikipedia.org/wiki/Search_engine_optimization,1724,82,43.21957637997434,seo|search|retrieved|page|google
+https://en.wikipedia.org/wiki/Content_marketing,5015,268,36.67971907083083,marketing|content|content marketing|retrieved|brand
+https://simple.wikipedia.org/wiki/Content_marketing,640,29,38.92364406779663,marketing|content marketing|content|people|retrieved
+https://en.wikipedia.org/wiki/Machine_learning,27979,1500,29.22470917438727,learning|machine learning|machine|data|archived
+https://simple.wikipedia.org/wiki/Machine_learning,2204,86,12.306813959135752,learning|machine learning|machine|network|artificial
+https://en.wikipedia.org/wiki/Artificial_intelligence,52125,3178,40.96386440786512,ai|intelligence|archived|retrieved|2024
+https://simple.wikipedia.org/wiki/Artificial_intelligence,4759,206,22.43480474735395,artificial|intelligence|ai|machine|learning
+https://en.wikipedia.org/wiki/Digital_marketing,15350,886,34.25175951573476,marketing|digital|digital marketing|brand|media
+https://simple.wikipedia.org/wiki/Digital_marketing,448,16,25.11913160319412,marketing|digital marketing|digital|social media|online
+https://www.reuters.com/technology/artificial-intelligence/,0,0,0.0,
+https://www.cnbc.com/artificial-intelligence/,0,0,0.0,
+https://www.bbc.com/news/topics/c404v061z99t,0,0,0.0,
+https://www.theguardian.com/technology/artificialintelligenceai,740,49,59.19828921759441,2025|ai|artificial|intelligence|2025 11
+https://apnews.com/hub/artificial-intelligence,586,13,13.392844578629564,ai|google|new|artificial|amazon
+https://abcnews.go.com/alerts/technology,8135,260,39.8038271595596,2025|new|amazon|ai|10
