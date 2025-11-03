@@ -2,19 +2,21 @@
  ## Project Overview
  An ML-powered content analysis system that processes web content for SEO quality assessme
  ## Setup Instructions
- \```bash
+ 
  git clone https://github.com/Benisonjac/seo-content-detector
+ 
  cd seo-content-detector
+ 
  pip install -r requirements.txt
+ 
  jupyter notebook notebooks/seo_pipeline.ipynb
- \```
+ 
  ## Quick Start
  1. Download dataset from Kaggle
  2. Place `data.csv` in `data/` folder
  3. Run notebook cells sequentially
  4. Check outputs in `data/` folder
- ## Deployed Streamlit App (Optional)
- **Live Demo:** [Your URL Here]
+    
  ## Key Decisions
  ### 1. HTML Parser Choice
  **Decision:** BeautifulSoup with lxml parser  
@@ -54,13 +56,20 @@ Baseline: 0.64
  2. flesch_reading_ease (0.32)
  3. sentence_count (0.23)
  ### Duplicate Detection- Pages analyzed: 60- Duplicate pairs: 3- Thin content: 6 (10%)
+ 
  ## Limitations
  1. **HTML Parsing**: May fail for JavaScript-heavy sites
+ 
  2. **Synthetic Labels**: May not reflect true quality
+ 
  3. **Small Dataset**: Limited generalization (60-70 samples)
+ 
  ## Dataset
- **Source:** [Kaggle Dataset](https://www.kaggle.com/datasets/naveen1729/dataset-for-assig
+ **Source:** [Kaggle Dataset](https://www.kaggle.com/datasets/naveen1729/dataset-for-assignment
+ 
  60-70 URLs with pre-scraped HTML content--
+
 **Author:** Benison Jacob Benny
+
 **Date:** November 2025  
 **License:** MIT
